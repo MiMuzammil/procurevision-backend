@@ -1,0 +1,17 @@
+node_modules/
+.env
+*.zip
+*.exe
+*.pdf
+*.png
+*.jpg
+*.avif
+*.txt
+*.lnk
+Tor Browser/
+cyber-portfolio/
+Kopia_Backup/
+Kopia_Restore Files/
+myfirstdockerapp/
+Resume/
+git add .env.example
